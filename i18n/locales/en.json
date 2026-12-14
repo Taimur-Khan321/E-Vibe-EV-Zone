@@ -1,0 +1,55 @@
+{
+  "nav": {
+    "home": "Home",
+    "bikes": "Bikes",
+    "compare": "Compare",
+    "services": "Services",
+    "gallery": "Gallery",
+    "about": "About",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "contact": "Contact",
+    "bookTestRide": "Book a Test Ride"
+  },
+  "common": {
+    "inquireNow": "Inquire Now",
+    "bookTestRide": "Book Test Ride",
+    "viewDetails": "View Details",
+    "viewAllBikes": "View All Bikes",
+    "officialDealer": "Official Authorized LD Dealer",
+    "learnMore": "Learn More",
+    "sendMessage": "Send Message",
+    "subscribe": "Subscribe",
+    "whatsapp": "WhatsApp Us",
+    "callNow": "Call Now",
+    "loading": "Loading…",
+    "priceFrom": "From",
+    "range": "Range",
+    "topSpeed": "Top speed",
+    "motor": "Motor",
+    "battery": "Battery",
+    "filters": "Filters",
+    "reset": "Reset",
+    "noResults": "No bikes match your filters.",
+    "newsletterTitle": "EV tips in your inbox",
+    "newsletterLead": "Range tips, offers, and new LD arrivals — no spam.",
+    "emailPlaceholder": "Your email",
+    "language": "Language"
+  },
+  "home": {
+    "heroLead": "Official LD (Lal Din) electric scooters in Attock. Test ride on Kamra Road and ride home electric.",
+    "featuredTitle": "Featured LD scooters",
+    "featuredLead": "Seven configurations — graphene, sodium, and lithium — priced for Pakistan.",
+    "whyTitle": "Why buy from E-vibe EV Zone",
+    "whyLead": "Local authorized dealer support, not just a delivery box.",
+    "reviewsTitle": "Riders near Attock",
+    "ctaTitle": "Ready for a quieter, cheaper commute?",
+    "ctaLead": "Book a free test ride at our Kamra Road showroom today."
+  },
+  "footer": {
+    "tagline": "Ride Electric. Ride Smart.",
+    "rights": "All rights reserved.",
+    "quickLinks": "Quick links",
+    "visit": "Visit us"
+  }
+}
